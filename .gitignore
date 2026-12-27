@@ -1,0 +1,14 @@
+﻿.venv/
+venv/
+__pycache__/
+*.pyc
+.streamlit/secrets.toml
+
+data/raw/*
+!data/raw/experiment_assignment.csv
+
+data/processed/*
+!data/processed/analysis_orders.csv
+
+.env
+*.log
