@@ -12,3 +12,5 @@ data/processed/*
 
 .env
 *.log
+
+!data/processed/city_unit_economics.csv
