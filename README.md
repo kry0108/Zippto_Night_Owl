@@ -20,15 +20,14 @@ I worked on cleaning the order data, analyzing business metrics, comparing four 
 
 ```text
 Zippto_Night_Owl/
-│
-├── dashboard/       # Streamlit dashboard
-├── data/            # Raw and processed data
-├── notebooks/       # Jupyter analysis
-├── reports/         # Project reports
-├── sql/             # SQL files
-├── src/             # Python analysis scripts
-├── requirements.txt
-└── README.md
+|-- dashboard/
+|-- data/
+|-- notebooks/
+|-- reports/
+|-- sql/
+|-- src/
+|-- requirements.txt
+|-- README.md
 ```
 
 ## Work Done
@@ -48,11 +47,11 @@ Zippto_Night_Owl/
 | Raw orders | 340,249 |
 | Cleaned orders | 335,647 |
 | Night order share | 16.89% |
-| Day contribution per order | ₹97.17 |
-| Night contribution per order | -₹22.78 |
+| Day contribution per order | Rs. 97.17 |
+| Night contribution per order | -Rs. 22.78 |
 | Repeat night customers | 85.72% |
 
-The free-delivery experiment increased night-order frequency by 14.79%, but contribution per assigned user decreased by approximately ₹12.30.
+The free-delivery experiment increased night-order frequency by 14.79%, but contribution per assigned user decreased by approximately Rs. 12.30.
 
 Based on this analysis, I would not recommend offering free delivery to all customers. Targeted offers and better cost control should be tested first.
 
@@ -94,4 +93,4 @@ streamlit run dashboard/app.py
 
 **Khushboo Yadav**
 
-India AI Open – Data Analyst (Gen AI) Build
+India AI Open - Data Analyst (Gen AI) Build
